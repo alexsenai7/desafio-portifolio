@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<!-- <html lang="pt-BR" data-theme="light"> -->
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Alexssandro Araújo | Portifólio</title>
+   <meta name="description" content="Portifólio do desenvolvedor Alexssandro Araújo">
+   <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+   <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+   <!-- desenvolvendo o cabeçalho e menus mobile e desktop -->
+
+   <header id="header">
+
+      <nav class="header__nav">
+         <ul class="menu menu-principal">
+            <li class="menu-item">
+               <a href="#home" class="menu__link active">
+                  <span class="menu__text">Home</span>
+               </a>
+            </li>
+            <li class="menu-item">
+               <a href="#projetos" class="menu__link">
+                  <span class="menu__text">Projetos</span>
+               </a>
+            </li>
+            <li class="menu-item">
+               <a href="#sobre" class="menu__link">
+                  <span class="menu__text">Sobre</span>
+               </a>
+            </li>
+            <li class="menu-item">
+               <a href="#contato" class="menu__link">
+                  <span class="menu__text">Contato</span>
+               </a>
+            </li>
+         </ul>
+      </nav>
+
+
+      <div class="header__brand">
+         <img class="brand__logo" src="assets/img/logo.png" alt="">
+      </div>
+      <div class="header__toggle">
+         <!-- <img src="assets/img/Sun.png" alt=""> -->
+         <i id="toggleTheme" class="bi bi-sun"></i>
+         <!-- <i id="toggleTheme" class="bi bi-moon-stars"></i> -->
+         <!-- <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-sun"
+            viewBox="0 0 16 16">
+            <path
+               d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+         </svg> -->
+      </div>
+   </header>
+   <nav class="nav--mobile">
+      <ul class="menu menu-mobile">
+         <li class="menu-item">
+            <a href="#home" class="menu__link active">
+               <i class="bi bi-house-door menu__icon"></i>
+               <span class="menu__text">Home</span>
+            </a>
+         </li>
+         <li class="menu-item">
+            <a href="#projetos" class="menu__link">
+               <i class="bi bi-window-stack menu__icon"></i>
+               <span class="menu__text">Projetos</span>
+            </a>
+         </li>
+         <li class="menu-item">
+            <a href="#sobre" class="menu__link">
+               <i class="bi bi-person menu__icon"></i>
+               <span class="menu__text">Sobre</span>
+            </a>
+         </li>
+         <li class="menu-item">
+            <a href="#contato" class="menu__link">
+               <i class="bi bi-envelope menu__icon"></i>
+               <span class="menu__text">Contato</span>
+            </a>
+         </li>
+      </ul>
+   </nav>
+
+   <main id="home">
+      <div class="main__content1">
+         <h1><b>Soluções Criativas & </b> Desenvolvimento Front-end</h1>
+         <p>Alexssandro Araújo, Arapiraca - AL, Desenvolvedor e Instrutor Front-End.</p>
+         <ul class="menu menu--social">
+            <li>
+               <a class="menu__link" href="">
+                  <i class="menu__icon bi bi-github"></i>
+               </a>
+            </li>
+            <li>
+               <a class="menu__link" href="">
+                  <i class="menu__icon bi bi-linkedin"></i>
+               </a>
+            </li>
+            <li>
+               <a class="menu__link" href="">
+                  <i class="menu__icon bi bi-instagram"></i>
+               </a>
+            </li>
+         </ul>
+         <button class="btn btn--primary">
+            <span>Ver Projetos</span>
+            <i class="bi bi-arrow-down-right"></i>
+         </button>
+      </div>
+      <div class="main__content2">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/YeGn9nGies0?si=G5mSoC0-3-nQk6N7"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+   </main>
+   <section class="skills">
+      <h2>Conhecimento nas principais teclonogias do mercado</h2>
+      <ul class="skills__list">
+         <li class="skills__item">
+            <img class="skills__logo" src="assets/img/technologies/Angular.svg" alt="Logo Angular">
+         </li>
+         <li class="skills__item">
+            <img class="skills__logo" src="assets/img/technologies/TypeScript.svg" alt="Logo TypeScript">
+         </li>
+         <li class="skills__item">
+            <img class="skills__logo" src="assets/img/technologies/Bootstrap.svg" alt="Logo Bootstrap">
+         </li>
+         <li class="skills__item">
+            <img class="skills__logo" src="assets/img/technologies/SASS.svg" alt="Logo SASS">
+         </li>
+      </ul>
+   </section>
+
+   <section id="projetos" class="projects">
+      <h2>Projetos</h2>
+      <div class="projects__container">
+         <div class="projets__card">
+            <img class="card__cover" src="assets/img/projects/josisbox.jpg" alt="Capa Josi's Box">
+            <div class="card__body">
+               <h3 class="card__title">
+                  Josi's Box Ecommerce
+               </h3>
+               <p class="card__description">
+                  Ecommerce de Livros
+               </p>
+               <ul class="card__list">
+                  <li>Lista de favoritos</li>
+                  <li>Carrinho de Compras</li>
+                  <li>Filtragem por preço e categoria</li>
+               </ul>
+               <ul class="skills__list">
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/Angular.svg" alt="Logo Angular">
+                  </li>
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/TypeScript.svg" alt="Logo TypeScript">
+                  </li>
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/Bootstrap.svg" alt="Logo Bootstrap">
+                  </li>
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/SASS.svg" alt="Logo SASS">
+                  </li>
+               </ul>
+               <div class="card__buttons">
+                  <button class="btn btn--primary">
+                     <span>Prévia</span>
+                     <i class="bi bi-arrow-down-right"></i>
+                  </button>
+                  <button class="btn">
+                     <span>Repositório</span>
+                  </button>
+               </div>
+
+            </div>
+         </div>
+      </div>
+      <div class="projects__container">
+         <div class="projets__card card--reverse">
+            <img class="card__cover" src="assets/img/projects/archstil.jpg" alt="Capa Archstil Blog">
+            <div class="card__body">
+               <h3 class="card__title">
+                  archstil blog
+               </h3>
+               <p class="card__description">
+                  A história por trás dos Estilos Arquitetônicos
+               </p>
+
+               <ul class="card__list">
+                  <li>Postagens relacionadas e em destaque</li>
+                  <li>Filtragem por tags e categorias</li>
+                  <li>Biografia do autor</li>
+               </ul>
+               <ul class="skills__list">
+                  <li class="skills__item">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                        class="bi bi-javascript" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                           d="M14 0a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM9.053 7.596v3.127l-.007 1.752q0 .498-.186.752t-.556.263q-.342 0-.528-.234-.185-.234-.185-.684v-.175H6.37v.185q0 .665.253 1.113.255.45.703.674.44.225 1.016.225.88 0 1.406-.498.527-.498.527-1.485l.007-1.752V7.596zm3.808-.108q-.585 0-1.006.244a1.67 1.67 0 0 0-.634.674 2.1 2.1 0 0 0-.225.996q0 .753.293 1.182.303.42.967.732l.469.215q.438.186.625.43.185.244.185.635 0 .478-.166.703-.156.224-.527.224-.361.001-.547-.244-.186-.243-.205-.752h-1.162q.02.996.498 1.524.479.527 1.386.527.909 0 1.417-.518.507-.517.507-1.484 0-.81-.332-1.289t-1.045-.79l-.449-.196q-.39-.166-.556-.381-.166-.214-.166-.576 0-.4.165-.596.177-.195.508-.195.361 0 .508.234.156.234.176.703h1.123q-.03-.976-.498-1.484-.47-.518-1.309-.518" />
+                     </svg>
+                  </li>
+                  <li class="skills__item">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                        class="bi bi-css" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                           d="M14 0a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V0zM4.59 7.498q-.908 0-1.455.508-.547.507-.547 1.484v3.106q0 .986.527 1.484t1.406.498q.576 0 1.016-.224.45-.225.703-.674.255-.45.254-1.114v-.185h-1.22v.176q0 .449-.186.683t-.527.235q-.372-.01-.557-.264-.186-.255-.186-.752V9.686q0-.547.166-.811.177-.264.577-.264.321 0 .517.225.195.224.195.693v.205h1.23V9.52q0-.674-.243-1.124a1.55 1.55 0 0 0-.664-.673q-.42-.225-1.006-.225m4.214-.01q-.586 0-1.006.244a1.67 1.67 0 0 0-.635.674 2.1 2.1 0 0 0-.225.996q0 .753.293 1.182.304.42.967.732l.469.215q.44.186.625.43.186.244.186.635 0 .478-.166.703-.157.224-.528.224-.36 0-.547-.244-.185-.243-.205-.752H6.87q.02.996.498 1.524.479.527 1.387.527t1.416-.518.508-1.484q0-.81-.332-1.289-.333-.479-1.045-.79l-.45-.196q-.39-.166-.556-.381-.165-.214-.166-.576 0-.4.166-.596.175-.195.508-.195.36 0 .508.234.156.234.175.703h1.123q-.03-.976-.498-1.484-.468-.518-1.308-.518m4.057 0q-.585 0-1.006.244a1.67 1.67 0 0 0-.634.674 2.1 2.1 0 0 0-.225.996q0 .753.293 1.182.303.42.967.732l.469.215q.438.186.625.43.185.244.185.635 0 .478-.166.703-.156.224-.527.224-.361.001-.547-.244-.186-.243-.205-.752h-1.162q.02.996.498 1.524.479.527 1.386.527.909 0 1.417-.518.507-.517.507-1.484 0-.81-.332-1.289t-1.045-.79l-.449-.196q-.39-.166-.556-.381-.166-.214-.166-.576 0-.4.165-.596.177-.195.508-.195.361 0 .508.234.156.234.176.703h1.123q-.03-.976-.498-1.484-.47-.518-1.309-.518" />
+                     </svg>
+                  </li>
+               </ul>
+               <div class="card__buttons">
+                  <button class="btn btn--primary">
+                     <span>Prévia</span>
+                     <i class="bi bi-arrow-down-right"></i>
+                  </button>
+                  <button class="btn">
+                     <span>Repositório</span>
+                  </button>
+               </div>
+
+            </div>
+         </div>
+      </div>
+      <div class="projects__container">
+         <div class="projets__card">
+            <img class="card__cover" src="assets/img/projects/games-store.jpg" alt="Capa Josi's Box">
+            <div class="card__body">
+               <h3 class="card__title">
+                  games store
+               </h3>
+               <p class="card__description">
+                  Loja online de Games
+               </p>
+               <ul class="card__list">
+                  <li>Listagem de favoritos</li>
+                  <li>Carrinho de compras</li>
+                  <li>Filtragem por preço e categoria</li>
+               </ul>
+               <ul class="skills__list">
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/Angular.svg" alt="Logo Angular">
+                  </li>
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/TypeScript.svg" alt="Logo TypeScript">
+                  </li>
+                  <li class="skills__item">
+                     <img class="skills__logo" src="assets/img/technologies/SASS.svg" alt="Logo SASS">
+                  </li>
+               </ul>
+               <div class="card__buttons">
+                  <button class="btn btn--primary">
+                     <span>Prévia</span>
+                     <i class="bi bi-arrow-down-right"></i>
+                  </button>
+                  <button class="btn">
+                     <span>Repositório</span>
+                  </button>
+               </div>
+
+            </div>
+         </div>
+
+      </div>
+      <a href="#projetos" class="todos-projetos">
+         <button class="btn btn--primary">
+            <span>Ver todos os Projetos</span>
+            <i class="bi bi-arrow-up-right"></i>
+         </button>
+      </a>
+   </section>
+
+   <section id="sobre" class="about">
+      <div class="imagem-sobre">
+         <div class="minha-imagem">
+            <img src="assets/img/desenhoAlex.png" alt="">
+         </div>
+         <div class="sobre-mim">
+            <h2>Sobre Min</h2>
+            <p>
+               Alexssandro Araújo, apaixonado por tecnologia, acredito que o crescimento profissional está diretamente
+               ligado ao
+               compartilhamento de conhecimento e à inovação. Um profissional de Tecnologia da Informação (TI) com
+               experiência em desenvolvimento de
+               sistemas, bancos de dados, soluções web e suporte em ambientes corporativos. Tenho interesse em unir
+               <b>prática</b> e conhecimento para criar soluções eficientes que gerem valor real para empresas e
+               pessoas.
+               Atualmente, atuo em projetos que envolvem educação, informática, e-commerce e tecnologia aplicada, sempre
+               com foco em resultados e aprendizado constante.
+            </p>
+            <p>
+               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-translate" viewBox="0 0 16 16">
+                  <path
+                     d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z" />
+                  <path
+                     d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31" />
+               </svg>
+               &nbsp; Inglês: Intermediário
+            </p>
+            <div class="card__buttons">
+               <a target="_blank" href="https://www.instagram.com/alexssandroaraujosantos/">
+                  <button class="btn btn--primary">
+                     <span>Conecte-se comigo</span>
+                     <i class="bi bi-arrow-up-right"></i>
+                  </button>
+               </a>
+               <a target="_blank" href="https://www.linkedin.com/in/alexssandro-santos-b8194230/">
+                  <button class="btn">
+                     <span>Currículo</span>
+                  </button>
+               </a>
+            </div>
+         </div>
+      </div>
+
+      <div class="formacao-cursos">
+         <div class="formacao-experiencia">
+            <div class="formacao">
+               <h3>Formação</h3>
+               <h4>Desenvolvimento de Software com Metodologia Ágil</h4>
+               <span></span>Abr 2023 - Atualmente
+               <span></span>Universidade Salvador
+               <span>Pós-graduação Lato Sensu - Especialização</span>
+            </div>
+            <div class="experiencia">
+               <h3>Experiências</h3>
+               <h4>Instrutor</h4>
+               <span>Digital Innovation One. Fev 2023 - Atualmente</span>
+               <span>Produção de conteúdos educacionais direcionados a alunos iniciantes que desejam construir uma base
+                  no
+                  Desenvolvimento Front-end.</span>
+               <ul>
+                  <li>Elaboração de ementas</li>
+                  <li>Ministração de aulas assíncronas</li>
+                  <li>Produção de materiais complementares</li>
+               </ul>
+            </div>
+         </div>
+
+         <div class="col2">
+            <h3>Cursos</h3>
+            <div class="accordion">
+               <div class="accordion__item">
+                  <buttom class="accordion__header">
+                     <span> Versionamento de Código com Git e GitHub
+                        Digital Innovation One. Fev 2023. 2h.</span>
+                     <i class="bi bi-caret-down"></i>
+                  </buttom>
+                  <div class="accordion__body">
+                     <p>O que é versionamento de código, Git e GitHub. Como instalar e configurar o Git em diferentes
+                        sistemas operacionais e como autenticar via Token e SSH. Como manusear repositórios, indo desde
+                        a criação e
+                        clonagem até o gerenciamento de branches, passando por todas as etapas de salvar, desfazer e
+                        sincronizar
+                        alterações com o repositório remoto.</p>
+                  </div>
+               </div>
+               <div class="accordion__item">
+                  <buttom class="accordion__header">
+                     <span> Contribuindo em um Projeto Open Source no GitHub
+                     </span>
+                     <i class="bi bi-caret-down"></i>
+                  </buttom>
+                  <div class="accordion__body">
+                     <p>Digital Innovation One. Fev 2023. 1h.
+                        Lab prático sobre colaboração em projetos de código aberto.</p>
+                  </div>
+               </div>
+               <div class="accordion__item">
+                  <buttom class="accordion__header">
+                     <span> Organizando seus Estudos com os Roadmaps DIO e o Notion </span>
+                     <i class="bi bi-caret-down"></i>
+                  </buttom>
+                  <div class="accordion__body">
+                     <p>
+                        Digital Innovation One. Fev 2023. 2h.
+
+                        Otimização dos estudos com os Roadmaps DIO, construindo um caderno de estudos com a ferramenta
+                        Notion.
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+
+
+         </div>
+      </div>
+   </section>
+
+   <section id="contato">
+      <div class="contato">
+         <h2>Contate-me</h2>
+         <p>
+            Estou disponível para serviços e novas conexões. Contate-me via e-mail e conecte-se comigo através das
+            minhas
+            redes sociais.
+         </p>
+
+         <div class="redes-sociais">
+            <span class="btn"><a class="redes" target="_blank" href="https://github.com/alexsenai7">
+                  <i class="bi bi-github"></i>
+                  <span>GitHub</span>
+               </a></span>
+            <span class="btn"><a class="redes" target="_blank"
+                  href="https://www.linkedin.com/in/alexssandro-santos-b8194230/">
+                  <i class="bi bi-linkedin"></i>
+                  <span>LinkedIn </span>
+               </a></span>
+            <span class="btn"><a target="_blank" class="redes"
+                  href="https://www.instagram.com/alexssandroaraujosantos/">
+                  <i class="bi bi-instagram"></i>
+                  <span>Instagram </span>
+               </a></span>
+         </div>
+         <div class="card__buttons">
+            <a target="_blank" href="https://www.linkedin.com/in/alexssandro-santos-b8194230/">
+               <button class="btn btn--primary">
+                  <span>alex.araujo77@gmail.com</span>
+                  <i class="bi bi-arrow-up-right"></i>
+               </button>
+            </a>
+         </div>
+      </div>
+   </section>
+
+
+   <footer>
+      <p>
+         &copy; 2023. Todos os Direitos Reservados. Alexssandro Araújo. Desenvolvido por <a
+            href="https://github.com/alexsenai7" target="_blank">AA</a>.
+      </p>
+   </footer>
+
+   <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>
